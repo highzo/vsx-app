@@ -1,0 +1,32 @@
+# 构建产物 / 安装包（1.1G）
+release-new/
+release/
+dist/
+out/
+unpackage/
+*.exe
+*.apk
+*.zip
+
+# 打包的二进制运行时（vendor/node + vendor/ffmpeg，用户自备）
+vendor/
+
+# 截图、备份源码、计划草稿
+screenshots/
+backup-src-*/
+.plan/
+*.bak*
+*.tmp
+
+# 诊断 / 验收脚本（一次性）
+desktop/_*
+_*.py
+_*.cjs
+
+# 依赖
+node_modules/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+*.log

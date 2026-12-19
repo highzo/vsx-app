@@ -1,0 +1,49 @@
+{
+  "pages": [
+    {
+      "path": "pages/work/work",
+      "style": { "navigationBarTitleText": "制作" }
+    },
+    {
+      "path": "pages/publish/publish",
+      "style": { "navigationBarTitleText": "发布" }
+    },
+    {
+      "path": "pages/ad/ad",
+      "style": { "navigationBarTitleText": "广告位" }
+    },
+    {
+      "path": "pages/settings/settings",
+      "style": { "navigationBarTitleText": "设置" }
+    },
+    {
+      "path": "pages/help/help",
+      "style": { "navigationBarTitleText": "帮助" }
+    },
+    {
+      "path": "pages/mine/mine",
+      "style": { "navigationBarTitleText": "我的" }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "视频剪影解说",
+    "navigationBarBackgroundColor": "#fffefb",
+    "backgroundColor": "#f4f2ec",
+    "navigationStyle": "default"
+  },
+  "tabBar": {
+    "color": "#8b857a",
+    "selectedColor": "#14615c",
+    "backgroundColor": "#fffefb",
+    "borderStyle": "black",
+    "height": "54px",
+    "fontSize": "11px",
+    "list": [
+      { "pagePath": "pages/work/work", "text": "制作" },
+      { "pagePath": "pages/publish/publish", "text": "发布" },
+      { "pagePath": "pages/mine/mine", "text": "我的" },
+      { "pagePath": "pages/settings/settings", "text": "设置" }
+    ]
+  }
+}
